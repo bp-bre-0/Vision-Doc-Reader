@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  .prose-stone h1 { @apply text-2xl font-bold mb-4 mt-6; }
+  .prose-stone h2 { @apply text-xl font-bold mb-3 mt-5; }
+  .prose-stone h3 { @apply text-lg font-bold mb-2 mt-4; }
+  .prose-stone p { @apply mb-4 leading-relaxed; }
+  .prose-stone ul { @apply list-disc pl-6 mb-4; }
+  .prose-stone ol { @apply list-decimal pl-6 mb-4; }
+  .prose-stone li { @apply mb-1; }
+  .prose-stone strong { @apply font-bold; }
+  .prose-stone em { @apply italic; }
+  .prose-stone code { @apply bg-stone-100 px-1.5 py-0.5 rounded text-sm font-mono; }
+  .prose-stone pre { @apply bg-stone-900 text-stone-100 p-4 rounded-xl overflow-x-auto mb-4; }
+  .prose-stone blockquote { @apply border-l-4 border-emerald-500 pl-4 italic text-stone-600 mb-4; }
+  
+  /* Table Styles */
+  .prose-stone table { @apply w-full border-collapse mb-6 text-sm overflow-hidden rounded-xl border border-stone-200 shadow-sm; }
+  .prose-stone thead { @apply bg-stone-50 border-b-2 border-stone-200; }
+  .prose-stone th { @apply px-4 py-3 text-left font-bold text-stone-800 border-r border-stone-200 last:border-r-0; }
+  .prose-stone td { @apply px-4 py-3 border-b border-stone-100 text-stone-600 border-r border-stone-100 last:border-r-0 align-top; }
+  .prose-stone tr:last-child td { @apply border-b-0; }
+  .prose-stone tr:nth-child(even) { @apply bg-stone-50/50; }
+  .prose-stone tr:hover { @apply bg-emerald-50/40 transition-colors; }
+  
+  /* Alignment helpers for markdown tables */
+  .prose-stone th[align="center"], .prose-stone td[align="center"] { @apply text-center; }
+  .prose-stone th[align="right"], .prose-stone td[align="right"] { @apply text-right; }
+}

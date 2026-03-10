@@ -1,0 +1,5 @@
+{
+  "name": "Vision & Doc Reader",
+  "description": "Upload images or PDFs to analyze and extract information using Google Gemini AI.",
+  "requestFramePermissions": []
+}
